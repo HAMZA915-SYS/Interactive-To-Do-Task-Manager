@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>Interactive To-Do & Task Manager</title>
+
+ 
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Interactive To-Do & Task Manager</h1>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- Task Input Section -->
+    <section class="task-input" aria-label="Add new task">
+      <input 
+        type="text" 
+        id="taskInput" 
+        placeholder="Enter your task..." 
+        aria-label="Task description"
+      />
+      <button id="addTaskBtn">Add Task</button>
+    </section>
+
+    <!-- Task List -->
+    <section>
+      <ul id="taskList" aria-live="polite">
+        <!-- Tasks added dynamically -->
+      </ul>
+      <p id="emptyMsg" class="empty">No tasks yet. Add one above</p>
+    </section>
+
+    <!-- Counter -->
+    <div class="counter">
+      <span>Total: <strong id="totalCount">0</strong></span>
+      <span>Completed: <strong id="completedCount">0</strong></span>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    Simple Task Manager
+  </footer>
+
+ <script src="app.js"></script>
+</body>
+</html>
